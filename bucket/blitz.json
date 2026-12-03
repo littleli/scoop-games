@@ -1,12 +1,12 @@
 {
-    "version": "3.0.34",
+    "version": "3.0.35",
     "description": "Personalized stats and insights powered by billions of matches",
     "homepage": "https://blitz.gg",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://blitz-main.blitz.gg/Blitz-3.0.34.exe#/dl.7z",
-            "hash": "aa1fb8cbdf3faa0962eec1bad7f91b47b1cde2943c8b6f087b49680282e94803"
+            "url": "https://blitz-main.blitz.gg/Blitz-3.0.35.exe#/dl.7z",
+            "hash": "1e23b66499db170718e8d8a1c5bbf95dda31f7472277aa624dc38eea9bd701dd"
         }
     },
     "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
