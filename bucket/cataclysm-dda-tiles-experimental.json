@@ -1,12 +1,12 @@
 {
-    "version": "2026-12-27-1512",
+    "version": "2026-12-27-1614",
     "description": "Roguelike in a post-apocalyptic world (with sprite-based graphics, experimental build)",
     "homepage": "https://cataclysmdda.org",
     "license": "CC-BY-SA-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-27-1512/cdda-windows-with-graphics-and-sounds-x64-2026-12-27-1512.zip",
-            "hash": "db3ea8abf55eedaa0c2afbb5d2d28d7fabb1a650f5f693f56f8325e1f9719919"
+            "url": "https://github.com/CleverRaven/Cataclysm-DDA/releases/download/cdda-experimental-2026-12-27-1614/cdda-windows-with-graphics-and-sounds-x64-2026-12-27-1614.zip",
+            "hash": "5c628c41f966f69b659bbdc5d85852723a1064b83e479fdb7b515a732f705d20"
         }
     },
     "shortcuts": [
