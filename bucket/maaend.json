@@ -1,12 +1,12 @@
 {
-    "version": "3.7.0",
+    "version": "3.7.1",
     "description": "High-precision automation assistant. Designed for heavy-duty operations and maximum efficiency in Arknights: Endfield.",
     "homepage": "https://github.com/MaaEnd/MaaEnd",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v3.7.0/MaaEnd-win-x86_64-v3.7.0.zip",
-            "hash": "841e6f7bf3ec8208a1f677a0bf3de1696dada685917554227ece66d172121d55"
+            "url": "https://github.com/MaaEnd/MaaEnd/releases/download/v3.7.1/MaaEnd-win-x86_64-v3.7.1.zip",
+            "hash": "0f5c92c502725288c0965d50b4ce96f19ad5e09863bf38c3494b1e417e2d8b60"
         }
     },
     "bin": "MaaEnd.exe",
